@@ -2,7 +2,7 @@
 
 Dentist and former clinic owner, now studying **Applied A.I. Solutions Development** at George Brown Polytechnic in Toronto. I build and evaluate machine-learning and NLP models, with a focus on **clinical AI that clinicians can trust**.
 
-- 🦷 3 years running a multidisciplinary dental clinic (8 staff, 250–300 patient visits a month)
+- 🦷 3 years owning and leading a multidisciplinary dental clinic and a team of 10 staff
 - 🤖 Python · scikit-learn · NLTK · spaCy · gensim · CRF · sentence-transformers · BERTopic · OpenCV · pandas
 - ⚖️ Responsible AI: EU AI Act and GDPR risk assessment, human-oversight design
 - 🌐 Portfolio: [annakhani-dds.github.io](https://annakhani-dds.github.io) · [LinkedIn](https://www.linkedin.com/in/farideh-khani-dds-a7974a231)
